@@ -7,7 +7,7 @@ A brief description of what this project does and who it's for
 ## 1.Fork this repository
 OR
 
-On GitHub.com navigate to the https://github.com/MjStar24/BackendCampusCollaborate.git
+On GitHub.com navigate to the https://github.com/154pawan/BackendCampusCollaborate.git
 
 In the top-right corner of the page ,Click FORK.
 
